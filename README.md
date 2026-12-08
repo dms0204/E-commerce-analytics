@@ -10,6 +10,24 @@ This is an end-to-end data analyst portfolio project based on an E-commerce sale
 git clone https://github.com/dms0204/E-commerce-analytics
  ```
 
- ## Open amazon-sale-report.ipynb notebook
+ ## Open notebooks/amazon-sale-report.ipynb notebook
 
+This file contains:
+
+- Data overview
+- Data cleaning
+- Load data into MySQL
+
+## Open sql/amazon-sale-report.sql
+
+This file contains:
+
+- Sales performance overview
+- Revenue trends
+- Product performance
+- Order cancellations and returns
+- Fulfilment efficiency
  
+ ## Open dashboard/amazon-sale-report.pbix: Interactive Power BI dashboard of sales performance.
+
+ ## Open report/amazon-sale-report.pdf: Summary report of key findings and business recommendations.
